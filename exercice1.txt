@@ -1,0 +1,8 @@
+A:client  
+B:servuer 
+C:navigateur 
+1:le client envoi une requet http au serveur 
+2:le serveur recoit la requet  
+3:le serveur traite la requet 
+4: le serveur renvoi une reponse http 
+5:le navigateur affiche la page  
